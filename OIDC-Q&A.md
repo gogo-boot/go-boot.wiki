@@ -1,5 +1,9 @@
+## OIDC Implementation Best Practice
+https://auth0.com/docs/quickstart/webapp/golang/interactive
+https://github.com/auth0-samples/auth0-golang-web-app/tree/master/01-Login
 
-## [Why is my access token not a JWT? (Opaque Token)](https://community.auth0.com/t/why-is-my-access-token-not-a-jwt-opaque-token/31028)
+## Why is my access token not a JWT? (Opaque Token)
+https://community.auth0.com/t/why-is-my-access-token-not-a-jwt-opaque-token/31028
 
 ## Q : shall i store oidc access token in application server? or what is the best practice?
 
